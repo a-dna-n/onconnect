@@ -1,6 +1,7 @@
-track Vero_Ctrl_1
+track KDM6A_Ctrl_1
 bigDataUrl https://raw.githubusercontent.com/a-dna-n/onconnect/refs/heads/main/COVID_CRISPR/UCSC_hub/mChlSab1.0.hap1/KDM6A/Vero_Ctrl_1.bam
-shortLabel Vero_Ctrl_1
+shortLabel KDM6A_Ctrl_1
+longLabel KDM6A_Ctrl_1
 type bam
 visibility show
 autoScale on
@@ -8,10 +9,10 @@ alwaysZero on
 doWiggle on
 group KDM6A
 
-track Vero_Ctrl_2
+track KDM6A_Ctrl_2
 bigDataUrl https://raw.githubusercontent.com/a-dna-n/onconnect/refs/heads/main/COVID_CRISPR/UCSC_hub/mChlSab1.0.hap1/KDM6A/Vero_Ctrl_2.bam
-shortLabel Vero_Ctrl_2
-longLabel Vero_Ctrl_2
+shortLabel KDM6A_Ctrl_2
+longLabel KDM6A_Ctrl_2
 type bam
 visibility show
 autoScale on
@@ -19,10 +20,10 @@ alwaysZero on
 doWiggle on
 group KDM6A
 
-track Vero_KO_1
+track KDM6A_KO_1
 bigDataUrl https://raw.githubusercontent.com/a-dna-n/onconnect/refs/heads/main/COVID_CRISPR/UCSC_hub/mChlSab1.0.hap1/KDM6A/Vero_KDM6A_KO_1.bam
-shortLabel Vero_KO_1
-longLabel Vero_KO_1
+shortLabel KDM6A_KO_1
+longLabel KDM6A_KO_1
 type bam
 visibility show
 autoScale on
@@ -31,10 +32,10 @@ doWiggle on
 group KDM6A
 
 
-track Vero_KO_2
+track KDM6A_KO_2
 bigDataUrl https://raw.githubusercontent.com/a-dna-n/onconnect/refs/heads/main/COVID_CRISPR/UCSC_hub/mChlSab1.0.hap1/KDM6A/Vero_KDM6A_KO_2.bam
-shortLabel Vero_KO_2
-longLabel Vero_KO_2
+shortLabel KDM6A_KO_2
+longLabel KDM6A_KO_2
 type bam
 visibility show
 autoScale on
