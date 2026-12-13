@@ -3,7 +3,7 @@
 name KDM6A
 label KDM6A
 priority 1
-defaultIsClosed 1
+defaultIsClosed 0
 
 name HMGB1
 label HMGB1
